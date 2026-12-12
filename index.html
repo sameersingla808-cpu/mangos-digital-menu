@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff8a24">
+  <meta name="description" content="View the Mango's Burger Cafe food menu and prices.">
+  <title>Mango's Burger Cafe | Digital Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff7ed;
+      color: #252018;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    header {
+      background: #ff8a24;
+      color: #fff;
+      text-align: center;
+      padding: 18px 12px 14px;
+    }
+    header h1 { margin: 0; font-size: clamp(22px, 5vw, 32px); }
+    header p { margin: 6px 0 0; font-size: 14px; }
+    main { max-width: 900px; margin: 0 auto; padding: 12px; }
+    .hint {
+      text-align: center;
+      font-size: 14px;
+      margin: 4px 0 12px;
+      color: #5b5148;
+    }
+    .menu-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 3px 16px rgba(0,0,0,.12);
+    }
+    footer {
+      text-align: center;
+      padding: 18px 10px 26px;
+      color: #66594d;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mango's Burger Cafe</h1>
+    <p>Digital Menu · Burgers · Bites · Good Vibes</p>
+  </header>
+  <main>
+    <p class="hint">Tap the menu image and pinch to zoom in on prices and items.</p>
+    <img class="menu-image" src="menu.png" alt="Mango's Burger Cafe complete food menu with items and prices">
+  </main>
+  <footer>Thank you for visiting Mango's Burger Cafe!</footer>
+</body>
+</html>
